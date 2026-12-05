@@ -1,15 +1,18 @@
 # ArbitrageAR-USDT - Configuration for Claude Code
 
+## Código primero
+El código (fuentes, tests, config, CI) es la fuente de verdad. Los docs, ADR y glossary son complementarios y pueden estar desactualizados: si no coinciden con el código, seguí el código, anotá la diferencia en una línea y no frenes el trabajo. Un error se diagnostica corriendo algo que lo reproduzca, no leyendo docs. Al dueño, respondé en 2-3 renglones: qué ves y qué vas a hacer; si hace falta más, grill-me de a una pregunta.
+
 ## Vault de Obsidian (cerebro del proyecto)
 
 Este proyecto usa un vault de Obsidian en `obsidian/` como memoria extendida.
-**Al iniciar cada sesion, leer obligatoriamente:**
+**Notas de apoyo (consultarlas si hacen falta, sin frenar el trabajo):**
 1. `obsidian/00-README.md`
 2. `obsidian/01-Agentes/Reglas para agentes.md`
 3. `obsidian/02-Estandares/Stack tecnologico.md` y `obsidian/02-Estandares/Convenciones de codigo.md`
 
 El vault contiene el detalle de arquitectura, analisis, testing y deployments.
-Estas notas tienen prioridad sobre cualquier suposicion general.
+Estas notas son complementarias: si no coinciden con el código, manda el código.
 
 ## Project Overview
 
